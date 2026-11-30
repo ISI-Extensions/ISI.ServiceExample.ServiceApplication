@@ -31,7 +31,7 @@ namespace ISI.ServiceExample.Repository
 		[ISI.Extensions.Repository.RecordProperty(ColumnName = "Name", PropertySize = 255)]
 		public string Name { get; set; }
 
-		[ISI.Extensions.Repository.RecordProperty(ColumnName = "MoreComplexObject")]
+		[ISI.Extensions.Repository.RecordProperty(ColumnName = "MoreComplexObject", CanBeJsonBSerialized = true)]
 		public ISI.ServiceExample.Repository.SerializableEntities.IMoreComplexObject MoreComplexObject { get; set; }
 
 		[ISI.Extensions.Repository.RecordProperty(ColumnName = "IsActive")]
